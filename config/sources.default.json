@@ -1,0 +1,88 @@
+{
+  "sources": [
+    {
+      "name": "v2ex_qna",
+      "parser": "v2ex",
+      "url": "https://www.v2ex.com/api/topics/show.json?node_name=qna",
+      "ask_only": true,
+      "enabled": true,
+      "note": "V2EX 问与答节点（官方公开 JSON 接口）"
+    },
+    {
+      "name": "v2ex_ideas",
+      "parser": "v2ex",
+      "url": "https://www.v2ex.com/api/topics/show.json?node_name=ideas",
+      "ask_only": false,
+      "enabled": true,
+      "note": "V2EX 奇思妙想节点"
+    },
+    {
+      "name": "v2ex_latest",
+      "parser": "v2ex",
+      "url": "https://www.v2ex.com/api/topics/latest.json",
+      "ask_only": false,
+      "enabled": true,
+      "note": "V2EX 最新主题"
+    },
+    {
+      "name": "appinn_ask_rss",
+      "parser": "rss",
+      "url": "https://meta.appinn.net/c/ask/7.rss",
+      "ask_only": true,
+      "enabled": true,
+      "note": "小众软件问题求助区（Discourse 分类 ID=7）"
+    },
+    {
+      "name": "obsidian_zh_ask",
+      "parser": "rss",
+      "url": "https://forum-zh.obsidian.md/c/6.rss",
+      "ask_only": true,
+      "enabled": true,
+      "note": "Obsidian 中文论坛疑问解答区（Discourse 分类 ID=6；注意不要误用 c/questions/5.rss 公告区）"
+    },
+    {
+      "name": "hn_ask",
+      "parser": "hacker_news",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?tags=ask_hn&hitsPerPage=15",
+      "ask_only": true,
+      "enabled": true,
+      "note": "Hacker News Ask HN（官方 Algolia 搜索 API）"
+    },
+    {
+      "name": "github_issues",
+      "parser": "github_issues",
+      "url": "https://api.github.com/search/issues?q=is:issue+is:open+help+wanted+automation+-Backlog+-QUEUE+-Registry&sort=updated&order=desc&per_page=15",
+      "ask_only": false,
+      "enabled": true,
+      "note": "GitHub 公开自动化求助 Issues（已排除内部看板关键词）"
+    },
+    {
+      "name": "softwarerecs_se",
+      "parser": "stackexchange",
+      "url": "https://api.stackexchange.com/2.3/questions?order=desc&sort=activity&site=softwarerecs&pagesize=15&filter=withbody",
+      "ask_only": true,
+      "enabled": true,
+      "note": "Software Recommendations Stack Exchange（官方开放 API，免密钥）"
+    }
+  ],
+  "github_gate": {
+    "min_stars": 300,
+    "active_stars": 100,
+    "active_days": 365,
+    "cache_ttl_days": 7,
+    "prefer_gh_cli": true,
+    "search_limit": 25,
+    "min_repo_size_kb": 5,
+    "max_blocking_repos": 12,
+    "per_query_blocking_quota": 4
+  },
+  "filters": {
+    "blocked_keywords": [],
+    "extra_ask_sources": []
+  },
+  "radar": {
+    "dedupe_days": 14,
+    "history_retention_days": 30,
+    "max_backups": 2
+  }
+}

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Local secrets & runtime output
+.env
+.env.local
+output/
+.vibe-radar/
+data/
+logs/
+*.tmp

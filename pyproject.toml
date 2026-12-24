@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vibe-radar"
+version = "0.2.0"
+description = "Standalone blue-ocean micro-SaaS / Vibe Coding opportunity radar (CLI + self-contained AI Skill)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/anyayuqiuuu/vibe-radar"
+Repository = "https://github.com/anyayuqiuuu/vibe-radar"
+Issues = "https://github.com/anyayuqiuuu/vibe-radar/issues"
+
+[project.scripts]
+vibe-radar = "vibe_radar.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
